@@ -1,0 +1,34 @@
+[
+  {
+    "brandId": 1,
+    "name": "Loaded",
+    "headquarters": {
+      "city": "Spiral",
+      "country": "Potato"
+    }
+  },
+  {
+    "brandId": 2,
+    "name": "Sauce",
+    "headquarters": {
+      "city": "Mess",
+      "country": "Tomato"
+    }
+  },
+  {
+    "brandId": 3,
+    "name": "Golden",
+    "headquarters": {
+      "city": "Limgrave",
+      "country": "Lands Between"
+    }
+  },
+  {
+    "brandId": 4,
+    "name": "GameUp",
+    "headquarters": {
+      "city": "Atlanta",
+      "country": "U.S."
+    }
+  }
+]
