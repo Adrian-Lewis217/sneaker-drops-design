@@ -1,0 +1,5 @@
+GET /sneakers -> 200
+GET /sneakers/2 -> 200
+PUT /sneakers/3 -> 200
+POST /sneakers ->  201
+DELETE /sneakers/4 -> 204
