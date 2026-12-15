@@ -1,0 +1,32 @@
+[
+  {
+    "sneakerID": 1,
+    "brand": "snaker",
+    "model": "rattle",
+    "price": 74.99
+  },
+  {
+    "sneakerID": 2,
+    "brand": "Potato",
+    "model": "Crispy",
+    "price": 44.99
+  },
+  {
+    "sneakerID": 3,
+    "brand": "Jordan",
+    "model": "Air",
+    "price": 275.99
+  },
+  {
+    "sneakerID": 4,
+    "brand": "Nike",
+    "model": "Supreme",
+    "price": 324.99
+  },
+  {
+    "sneakerID": 5,
+    "brand": "Adidas",
+    "model": "Ultraboost",
+    "price": 144.99
+}
+]
